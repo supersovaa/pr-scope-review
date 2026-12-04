@@ -7,6 +7,12 @@ description: Use when reviewing any pull request. Classify required fixes as cur
 
 During the review, compare changes in the diff and proposed fixes with the PR’s purpose. When a change needs a scope decision, classify where it belongs. This also applies to fixes for pre-existing issues found during review. It is especially useful for documentation PRs and also applies to code and other changes.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| レビュー | PR をレビューする |
+
 ## Core rule
 
 Judge a proposed fix by whether it is required for the current PR to fulfill its purpose.
